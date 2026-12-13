@@ -1,0 +1,164 @@
+[
+ {
+  "text": "Это",
+  "startMs": 300,
+  "endMs": 630,
+  "para": 0
+ },
+ {
+  "text": "живая",
+  "startMs": 680,
+  "endMs": 1010,
+  "para": 0
+ },
+ {
+  "text": "сцена:",
+  "startMs": 1060,
+  "endMs": 1390,
+  "para": 0
+ },
+ {
+  "text": "комната,",
+  "startMs": 1440,
+  "endMs": 1770,
+  "para": 0
+ },
+ {
+  "text": "герой",
+  "startMs": 1820,
+  "endMs": 2150,
+  "para": 0
+ },
+ {
+  "text": "и",
+  "startMs": 2200,
+  "endMs": 2530,
+  "para": 0
+ },
+ {
+  "text": "предметы,",
+  "startMs": 2580,
+  "endMs": 2910,
+  "para": 0
+ },
+ {
+  "text": "которые",
+  "startMs": 2960,
+  "endMs": 3290,
+  "para": 0
+ },
+ {
+  "text": "появляются",
+  "startMs": 3340,
+  "endMs": 3670,
+  "para": 0
+ },
+ {
+  "text": "точно",
+  "startMs": 3720,
+  "endMs": 4050,
+  "para": 0
+ },
+ {
+  "text": "на",
+  "startMs": 4100,
+  "endMs": 4430,
+  "para": 0
+ },
+ {
+  "text": "словах.",
+  "startMs": 4480,
+  "endMs": 4810,
+  "para": 0
+ },
+ {
+  "text": "Каждые",
+  "startMs": 5460,
+  "endMs": 5790,
+  "para": 1
+ },
+ {
+  "text": "две",
+  "startMs": 5840,
+  "endMs": 6170,
+  "para": 1
+ },
+ {
+  "text": "секунды",
+  "startMs": 6220,
+  "endMs": 6550,
+  "para": 1
+ },
+ {
+  "text": "на",
+  "startMs": 6600,
+  "endMs": 6930,
+  "para": 1
+ },
+ {
+  "text": "экране",
+  "startMs": 6980,
+  "endMs": 7310,
+  "para": 1
+ },
+ {
+  "text": "происходит",
+  "startMs": 7360,
+  "endMs": 7690,
+  "para": 1
+ },
+ {
+  "text": "новое",
+  "startMs": 7740,
+  "endMs": 8070,
+  "para": 1
+ },
+ {
+  "text": "событие.",
+  "startMs": 8120,
+  "endMs": 8450,
+  "para": 1
+ },
+ {
+  "text": "Отправьте",
+  "startMs": 9100,
+  "endMs": 9430,
+  "para": 2
+ },
+ {
+  "text": "это",
+  "startMs": 9480,
+  "endMs": 9810,
+  "para": 2
+ },
+ {
+  "text": "видео",
+  "startMs": 9860,
+  "endMs": 10190,
+  "para": 2
+ },
+ {
+  "text": "тому,",
+  "startMs": 10240,
+  "endMs": 10570,
+  "para": 2
+ },
+ {
+  "text": "кому",
+  "startMs": 10620,
+  "endMs": 10950,
+  "para": 2
+ },
+ {
+  "text": "оно",
+  "startMs": 11000,
+  "endMs": 11330,
+  "para": 2
+ },
+ {
+  "text": "пригодится.",
+  "startMs": 11380,
+  "endMs": 11710,
+  "para": 2
+ }
+]
